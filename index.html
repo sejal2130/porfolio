@@ -1,289 +1,1344 @@
+
 <!DOCTYPE html>
+<html lang="en" data-theme="light">
 
-<html class="scroll-smooth" data-theme="light" lang="en">
 <head>
-<meta charset="utf-8"/>
-<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
-<title>Sejal Bangar | AI &amp; Software Engineering Portfolio</title>
-<!-- Tailwind CSS CDN -->
+    <meta charset="UTF-8">
 
-<!-- Font Awesome Icons -->
-<link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet"/>
-<link rel="stylesheet" href="./style.css?v=skyblue1">
-<meta content="Sejal Bangar — Computer Engineering, AI, full stack development and cloud portfolio." name="description"/></head>
-<body class="bg-slate-900 text-slate-100 font-sans antialiased selection:bg-teal-500 selection:text-white">
-<!-- Navigation -->
-<nav class="fixed top-0 left-0 w-full bg-slate-900/80 backdrop-blur-md z-50 border-b border-slate-800">
-<div class="max-w-6xl mx-auto px-6 py-4 flex justify-between items-center">
-<a class="text-xl font-bold text-teal-400" href="#hero">SB<span class="text-white">.dev</span></a>
-<div class="hidden md:flex space-x-8 text-sm font-medium">
-<a class="hover:text-teal-400 transition" href="#about">About</a>
-<a class="hover:text-teal-400 transition" href="#skills">Skills</a>
-<a class="hover:text-teal-400 transition" href="#experience">Experience</a>
-<a class="hover:text-teal-400 transition" href="#projects">Projects</a>
-<a class="hover:text-teal-400 transition" href="#achievements">Achievements</a>
-<a class="hover:text-teal-400 transition" href="#contact">Contact</a>
-<a href="#resume">Resume</a></div>
-<button aria-controls="mobile-menu" aria-expanded="false" aria-label="Toggle navigation" class="md:hidden text-slate-300 focus:outline-none" id="mobile-menu-btn">
-<i class="fa-solid fa-bars text-xl"></i>
-</button>
-<button aria-label="Switch color theme" id="theme-toggle" title="Switch color theme">☀</button></div>
-<!-- Mobile Dropdown -->
-<div class="hidden md:hidden bg-slate-800 px-6 py-4 space-y-3" id="mobile-menu">
-<a class="block hover:text-teal-400" href="#about">About</a>
-<a class="block hover:text-teal-400" href="#skills">Skills</a>
-<a class="block hover:text-teal-400" href="#experience">Experience</a>
-<a class="block hover:text-teal-400" href="#projects">Projects</a>
-<a class="block hover:text-teal-400" href="#achievements">Achievements</a>
-<a class="block hover:text-teal-400" href="#contact">Contact</a>
-<a href="./resume.pdf"
-   class="secondary"
-   download="Sejal_Bangar_Resume.pdf">
-    <i class="fa-solid fa-download"></i>
-    &nbsp; Download Resume
-</a>
-</nav>
-<!-- Hero Section -->
-<section class="hero" id="hero"><div class="hero-copy"><span class="eyebrow">COMPUTER ENGINEERING · PUNE</span><h1>Hi, I’m<br/><span class="gradient">Sejal Bangar.</span></h1><h2>Building intelligent digital solutions.</h2><p>Exploring AI engineering, full stack development and cloud automation to build practical, scalable software.</p><div class="hero-actions"><a class="primary" href="#projects">Explore my work ↗</a><a class="secondary" href="#contact">Get in touch</a><a class="secondary" href="#resume">Resume</a></div><div class="socials"><a aria-label="GitHub" href="https://github.com/sejal2130"><i class="fa-brands fa-github"></i></a><a aria-label="Email" href="mailto:sejalbangar92@gmail.com"><i class="fa-solid fa-envelope"></i></a></div></div><div aria-hidden="true" class="hero-art"><div class="orbit orbit-one"></div><div class="orbit orbit-two"></div><div class="orbit orbit-three"></div><div class="core">AI<span>ENGINEERING</span></div><span class="node n1">Python</span><span class="node n2">React</span><span class="node n3">Cloud</span><span class="node n4">ML</span></div></section>
-<!-- About Section -->
-<section class="py-20 px-6 max-w-5xl mx-auto reveal-section" id="about">
-<h2 class="text-3xl font-bold text-white mb-8 border-b border-slate-800 pb-4"><span class="text-teal-400 font-mono">01.</span> About Me</h2>
-<div class="grid md:grid-cols-3 gap-8">
-<div class="md:col-span-2 text-slate-300 space-y-4">
-<p>
-                    I am a Computer Engineering student at <strong class="text-white">Nutan Maharashtra Institute of Engineering and Technology (NMIET)</strong> with a CGPA of <strong class="text-teal-400">8.81/10</strong>.
-                </p>
-<p>
-                    My passion lies in full-stack architecture, system automation, and cloud deployments.
-                </p>
-<p>
-                    Currently, I'm expanding my knowledge in Data Science and Generative AI concepts like LangChain, RAG pipelines, and LLMs alongside robust Java backends.
-                </p>
-</div>
-<div class="bg-slate-800 p-6 rounded-xl border border-slate-700 space-y-4">
-<h3 class="text-xl font-semibold text-white mb-2">Education Quick View</h3>
-<div>
-<h4 class="text-teal-400 font-medium">B.E. Computer Engineering</h4>
-<p class="text-sm text-slate-400">NMIET, Pune | Present</p>
-<p class="text-sm text-slate-300">CGPA: 8.81 / 10</p>
-</div>
-<hr class="border-slate-700"/>
-<div>
-<h4 class="text-teal-400 font-medium">HSC (Higher Secondary)</h4>
-<p class="text-sm text-slate-400">2023 | 80.16%</p>
-</div>
-<hr class="border-slate-700"/>
-<div>
-<h4 class="text-teal-400 font-medium">SSC (Secondary School)</h4>
-<p class="text-sm text-slate-400">2021 | 82.60%</p>
-</div>
-</div>
-</div>
-</section>
-<!-- Skills Section -->
-<section class="py-20 px-6 max-w-5xl mx-auto reveal-section" id="skills">
-<h2 class="text-3xl font-bold text-white mb-8 border-b border-slate-800 pb-4"><span class="text-teal-400 font-mono">02.</span> Technical Skills</h2>
-<div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
-<div class="bg-slate-800/50 p-6 rounded-xl border border-slate-700/50 hover:border-teal-400/50 transition">
-<h3 class="text-xl font-bold text-white mb-4"><i class="fa-solid fa-code text-teal-400 mr-2"></i> Languages</h3>
-<div class="flex flex-wrap gap-2">
-<span class="skill-badge">Java</span>
-<span class="skill-badge">C++</span>
-<span class="skill-badge">Python</span>
-<span class="skill-badge">JavaScript</span>
-<span class="skill-badge">SQL</span>
-</div>
-</div>
-<div class="bg-slate-800/50 p-6 rounded-xl border border-slate-700/50 hover:border-teal-400/50 transition">
-<h3 class="text-xl font-bold text-white mb-4"><i class="fa-solid fa-layer-group text-teal-400 mr-2"></i> Web &amp; Full Stack</h3>
-<div class="flex flex-wrap gap-2">
-<span class="skill-badge">Spring Boot</span>
-<span class="skill-badge">REST APIs</span>
-<span class="skill-badge">MERN Stack</span>
-<span class="skill-badge">Node.js</span>
-<span class="skill-badge">Express.js</span>
-<span class="skill-badge">React</span>
-<span class="skill-badge">HTML5 / CSS3</span>
-<span class="skill-badge">Bootstrap</span>
-</div>
-</div>
-<div class="bg-slate-800/50 p-6 rounded-xl border border-slate-700/50 hover:border-teal-400/50 transition">
-<h3 class="text-xl font-bold text-white mb-4"><i class="fa-solid fa-cloud text-teal-400 mr-2"></i> DevOps &amp; Cloud</h3>
-<div class="flex flex-wrap gap-2">
-<span class="skill-badge">Jenkins</span>
-<span class="skill-badge">Docker</span>
-<span class="skill-badge">Kubernetes</span>
-<span class="skill-badge">AWS</span>
-<span class="skill-badge">Terraform</span>
-<span class="skill-badge">Git &amp; GitHub</span>
-<span class="skill-badge">Linux</span>
-</div>
-</div>
-<div class="bg-slate-800/50 p-6 rounded-xl border border-slate-700/50 hover:border-teal-400/50 transition">
-<h3 class="text-xl font-bold text-white mb-4"><i class="fa-solid fa-brain text-teal-400 mr-2"></i> AI &amp; Data Science</h3>
-<div class="flex flex-wrap gap-2">
-<span class="skill-badge">NumPy</span>
-<span class="skill-badge">Pandas</span>
-<span class="skill-badge">Matplotlib</span>
-<span class="skill-badge">Scikit-learn</span>
-<span class="skill-badge">TensorFlow</span>
-<span class="skill-badge">Generative AI</span>
-<span class="skill-badge">LangChain</span>
-<span class="skill-badge">RAG</span>
-</div>
-</div>
-<div class="bg-slate-800/50 p-6 rounded-xl border border-slate-700/50 hover:border-teal-400/50 transition">
-<h3 class="text-xl font-bold text-white mb-4"><i class="fa-solid fa-database text-teal-400 mr-2"></i> Databases</h3>
-<div class="flex flex-wrap gap-2">
-<span class="skill-badge">MySQL</span>
-<span class="skill-badge">MongoDB</span>
-</div>
-</div>
-<div class="bg-slate-800/50 p-6 rounded-xl border border-slate-700/50 hover:border-teal-400/50 transition">
-<h3 class="text-xl font-bold text-white mb-4"><i class="fa-solid fa-gears text-teal-400 mr-2"></i> Core Concepts</h3>
-<div class="flex flex-wrap gap-2">
-<span class="skill-badge">DSA</span>
-<span class="skill-badge">OOP</span>
-<span class="skill-badge">DBMS</span>
-<span class="skill-badge">OS</span>
-<span class="skill-badge">Networks</span>
-</div>
-</div>
-</div>
-</section>
-<!-- Experience Section -->
-<section class="py-20 px-6 max-w-5xl mx-auto reveal-section" id="experience">
-<h2 class="text-3xl font-bold text-white mb-8 border-b border-slate-800 pb-4"><span class="text-teal-400 font-mono">03.</span> Work Experience</h2>
-<div class="bg-slate-800/40 p-8 rounded-xl border border-slate-700">
-<div class="flex flex-col sm:flex-row sm:items-center justify-between mb-4">
-<div>
-<h3 class="text-2xl font-bold text-white">Cloud Computing &amp; DevOps Intern</h3>
-<p class="text-teal-400 font-medium">Scalefull <span class="text-slate-400 text-sm">(Remote)</span></p>
-</div>
-<span class="text-slate-400 font-mono text-sm mt-2 sm:mt-0">45 Days Internship</span>
-</div>
-<ul class="list-disc list-inside text-slate-300 space-y-2">
-<li>Worked with core DevOps utilities including <strong class="text-white">Jenkins, Docker, Kubernetes, Terraform</strong>, and <strong class="text-white">AWS</strong>.</li>
-<li>Developed an automated CI/CD pipeline leveraging Jenkins, Docker, and GitHub to streamline build, testing, and deployment processes.</li>
-<li>Gained practical experience in cloud infrastructure setup, containerization strategies, and automated workflows.</li>
-</ul>
-</div>
-</section>
-<!-- Projects Section -->
-<section class="py-20 px-6 max-w-5xl mx-auto reveal-section" id="projects">
-<h2 class="text-3xl font-bold text-white mb-8 border-b border-slate-800 pb-4"><span class="text-teal-400 font-mono">04.</span> Featured Projects</h2>
-<div aria-label="Filter projects" class="filters"><button aria-pressed="true" data-filter="all">All projects</button><button aria-pressed="false" data-filter="ai">AI</button><button aria-pressed="false" data-filter="web">Full stack / Web</button><button aria-pressed="false" data-filter="cloud">Cloud</button></div><div class="grid md:grid-cols-2 gap-6"><article class="project-card bg-slate-800 p-6 rounded-xl border border-slate-700" data-category="ai web"><div class="project-art"><i class="fa-solid fa-heart-pulse"></i><span>AI WEB</span></div><h3 class="text-xl font-bold mb-2">PCOSCare</h3><p class="text-slate-300 mb-4">Final-year project exploring machine-learning based PCOS risk screening and personalized lifestyle recommendations. Not a clinical diagnosis.</p><p class="text-teal-400 text-sm">Python · FastAPI · React · scikit-learn</p><a class="project-link" href="https://pcoscare-chi.vercel.app/" rel="noopener" target="_blank">View website ↗</a></article><article class="project-card bg-slate-800 p-6 rounded-xl border border-slate-700" data-category="web"><div class="project-art"><i class="fa-solid fa-cart-shopping"></i><span>WEB</span></div><h3 class="text-xl font-bold mb-2">ShopOne</h3><p class="text-slate-300 mb-4">MERN e-commerce project with product management, shopping cart, authentication and order workflows.</p><p class="text-teal-400 text-sm">MongoDB · Express · React · Node.js</p></article>
-<!-- Project 1 -->
-<div class="bg-slate-800 p-6 rounded-xl border border-slate-700 flex flex-col justify-between hover:-translate-y-1 transition project-card" data-category="web"><div class="project-art"><i class="fa-solid fa-heart-pulse"></i><span>WEB</span></div>
-<div>
-<div class="flex justify-between items-center mb-4">
-<i class="fa-regular fa-folder text-teal-400 text-3xl"></i>
-<a aria-label="View GitHub profile" class="text-slate-400 hover:text-teal-400 transition" href="https://github.com/sejal2130" rel="noopener noreferrer" target="_blank" title="GitHub profile (specific repository not provided)"><i class="fa-brands fa-github text-xl"></i></a>
-</div>
-<h3 class="text-xl font-bold text-white mb-2">Hospital Management System</h3>
-<p class="text-slate-300 text-sm mb-4">
-                        Role-based web application managing patient records, doctor allocations, appointments, and billing following standard MVC Architecture.
-                    </p>
-</div>
-<div class="flex flex-wrap gap-2 font-mono text-xs text-teal-400">
-<span>Java</span>
-<span>Spring Boot</span>
-<span>REST APIs</span>
-<span>MySQL</span>
-</div>
-</div>
-<!-- Project 2 -->
-<div class="bg-slate-800 p-6 rounded-xl border border-slate-700 flex flex-col justify-between hover:-translate-y-1 transition project-card" data-category="web"><div class="project-art"><i class="fa-solid fa-book-open"></i><span>WEB</span></div>
-<div>
-<div class="flex justify-between items-center mb-4">
-<i class="fa-regular fa-folder text-teal-400 text-3xl"></i>
-<a aria-label="View GitHub profile" class="text-slate-400 hover:text-teal-400 transition" href="https://github.com/sejal2130" rel="noopener noreferrer" target="_blank" title="GitHub profile (specific repository not provided)"><i class="fa-brands fa-github text-xl"></i></a>
-</div>
-<h3 class="text-xl font-bold text-white mb-2">Study Material Platform (NMIET)</h3>
-<p class="text-slate-300 text-sm mb-4">
-                        Academic web platform built for NMIET students to easily access, filter, and share subject-wise educational resources efficiently.
-                    </p>
-</div>
-<div class="flex flex-wrap gap-2 font-mono text-xs text-teal-400">
-<span>HTML/CSS</span>
-<span>JavaScript</span>
-<span>MySQL</span>
-</div>
-</div>
-<!-- Project 3 -->
-<div class="bg-slate-800 p-6 rounded-xl border border-slate-700 flex flex-col justify-between hover:-translate-y-1 transition md:col-span-2 project-card" data-category="ai cloud"><div class="project-art"><i class="fa-solid fa-brain"></i><span>AI CLOUD</span></div>
-<div>
-<div class="flex justify-between items-center mb-4">
-<i class="fa-regular fa-folder text-teal-400 text-3xl"></i>
-<a aria-label="View GitHub profile" class="text-slate-400 hover:text-teal-400 transition" href="https://github.com/sejal2130" rel="noopener noreferrer" target="_blank" title="GitHub profile (specific repository not provided)"><i class="fa-brands fa-github text-xl"></i></a>
-</div>
-<h3 class="text-xl font-bold text-white mb-2">Self-Development AI &amp; Cloud Implementations</h3>
-<p class="text-slate-300 text-sm mb-4">
-                        Hands-on practical development projects focusing on building generative AI workflows, RAG model experimentation, full-stack micro-services, and automated application deployments.
-                    </p>
-</div>
-<div class="flex flex-wrap gap-2 font-mono text-xs text-teal-400">
-<span>Python</span>
-<span>LangChain</span>
-<span>Cloud Computing</span>
-<span>Docker</span>
-</div>
-</div>
-</div>
-</section>
-<!-- Achievements Section -->
-<section class="py-20 px-6 max-w-5xl mx-auto reveal-section" id="achievements">
-<h2 class="text-3xl font-bold text-white mb-8 border-b border-slate-800 pb-4"><span class="text-teal-400 font-mono">05.</span> Achievements &amp; Honors</h2>
-<div class="grid sm:grid-cols-2 gap-4">
-<div class="bg-slate-800/40 p-5 rounded-lg border border-slate-700/50 flex items-start space-x-4">
-<i class="fa-solid fa-award text-teal-400 text-2xl mt-1"></i>
-<div>
-<h4 class="text-white font-semibold">Scholarship Awardee</h4>
-<p class="text-sm text-slate-400">Selected for both Katalyst India and Lila Poonawalla Foundation Scholarships for academic excellence.</p>
-</div>
-</div>
-<div class="bg-slate-800/40 p-5 rounded-lg border border-slate-700/50 flex items-start space-x-4">
-<i class="fa-solid fa-trophy text-teal-400 text-2xl mt-1"></i>
-<div>
-<h4 class="text-white font-semibold">Smart India Hackathon (SIH)</h4>
-<p class="text-sm text-slate-400">Selected among the Top 25 Teams nationwide in SIH competitions.</p>
-</div>
-</div>
-<div class="bg-slate-800/40 p-5 rounded-lg border border-slate-700/50 flex items-start space-x-4">
-<i class="fa-solid fa-code text-teal-400 text-2xl mt-1"></i>
-<div>
-<h4 class="text-white font-semibold">Katathon Hackathon Finalist</h4>
-<p class="text-sm text-slate-400">Reached the final round in the nationwide hackathon organized by TomTom.</p>
-</div>
-</div>
-<div class="bg-slate-800/40 p-5 rounded-lg border border-slate-700/50 flex items-start space-x-4">
-<i class="fa-solid fa-laptop-code text-teal-400 text-2xl mt-1"></i>
-<div>
-<h4 class="text-white font-semibold">DSA Competitive Coding</h4>
-<p class="text-sm text-slate-400">Solved 40+ LeetCode problems and secured Top 10 in College DSA Competition.</p>
-</div>
-</div>
-</div>
-</section>
-<!-- Contact Section -->
-<section class="py-20 px-6 mx-auto" id="resume"><h2 class="text-3xl font-bold mb-8 border-b pb-4">Resume</h2><div class="resume-panel"><h3 class="text-xl font-bold">Sejal Bangar · Computer Engineering</h3><p>AI engineering, full stack development and cloud computing.</p><p id="resume-status">Resume PDF will be available when uploaded.</p><a class="primary" download="" hidden="" href="resume.pdf" id="resume-download">Download resume ↓</a></div></section><section class="py-20 px-6 max-w-3xl mx-auto text-center reveal-section" id="contact">
-<h2 class="text-3xl font-bold text-white mb-4">Get In Touch</h2>
-<p class="text-slate-400 mb-6">I’m exploring opportunities in AI Engineering, Software Engineering, Full Stack Development and DevOps. Let’s connect!</p>
-<!-- Direct Email Display -->
-<div class="mb-8">
-<p class="text-sm text-slate-400 uppercase tracking-wider mb-1">Email Me Directly</p>
-<a class="text-teal-400 font-mono text-xl sm:text-2xl font-semibold hover:underline" href="mailto:sejalbangar92@gmail.com">
-                sejalbangar92@gmail.com
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <meta name="description"
+          content="Sejal Bangar - Computer Engineering, AI Engineering, Full Stack Development and Cloud Computing Portfolio">
+
+    <meta name="theme-color" content="#ffffff">
+
+    <title>Sejal Bangar | AI & Software Engineering</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+
+    <link rel="preconnect"
+          href="https://fonts.gstatic.com"
+          crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Space+Grotesk:wght@400;500;600;700&display=swap"
+          rel="stylesheet">
+
+    <link rel="stylesheet"
+          href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+    <link rel="stylesheet" href="./style.css?v=4">
+
+    <script src="./script.js?v=4" defer></script>
+</head>
+
+<body>
+
+    <div id="scroll-progress"></div>
+
+    <!-- ================= NAVIGATION ================= -->
+
+    <header class="header">
+
+        <nav class="navbar container">
+
+            <a href="#hero" class="logo">
+                SB<span>.dev</span>
             </a>
-</div>
-<a class="inline-block bg-teal-500 hover:bg-teal-600 text-slate-900 font-bold px-8 py-4 rounded-lg transition" href="mailto:sejalbangar92@gmail.com">
-<i class="fa-solid fa-paper-plane mr-2"></i>Send Email
-        </a>
-</section>
-<!-- Footer -->
-<footer class="py-6 text-center text-slate-500 text-sm border-t border-slate-800">
-<p>Designed &amp; Built by Sejal Bangar</p>
-</footer>
-<script src="./script.js?v=skyblue1" defer></script>
-<div aria-hidden="true" id="scroll-progress"></div><button aria-label="Back to top" id="back-top">↑</button></body>
+
+            <div class="nav-links" id="nav-links">
+
+                <a href="#hero" class="nav-link active">Home</a>
+                <a href="#about" class="nav-link">About</a>
+                <a href="#skills" class="nav-link">Skills</a>
+                <a href="#experience" class="nav-link">Experience</a>
+                <a href="#projects" class="nav-link">Projects</a>
+                <a href="#achievements" class="nav-link">Achievements</a>
+                <a href="#resume" class="nav-link">Resume</a>
+                <a href="#contact" class="nav-link">Contact</a>
+
+            </div>
+
+            <div class="nav-actions">
+
+                <button id="theme-toggle"
+                        class="icon-button"
+                        aria-label="Switch color theme">
+
+                    <i class="fa-solid fa-moon"></i>
+
+                </button>
+
+                <button id="menu-toggle"
+                        class="icon-button menu-toggle"
+                        aria-label="Open navigation"
+                        aria-controls="nav-links"
+                        aria-expanded="false">
+
+                    <i class="fa-solid fa-bars"></i>
+
+                </button>
+
+            </div>
+
+        </nav>
+
+    </header>
+
+    <main>
+
+        <!-- ================= HERO ================= -->
+
+        <section id="hero" class="hero">
+
+            <div class="hero-grid container">
+
+                <div class="hero-content">
+
+                    <div class="eyebrow">
+
+                        <span class="status-dot"></span>
+
+                        COMPUTER ENGINEERING · PUNE
+
+                    </div>
+
+                    <h1>
+                        Hi, I'm
+                        <span class="gradient-text">
+                            Sejal Bangar.
+                        </span>
+                    </h1>
+
+                    <h2>
+                        Building intelligent digital solutions.
+                    </h2>
+
+                    <div class="role-line">
+
+                        <span id="typing-text">AI Engineering</span>
+
+                        <span class="typing-cursor">|</span>
+
+                    </div>
+
+                    <p class="hero-description">
+
+                        Computer Engineering student passionate
+                        about Artificial Intelligence, Full Stack
+                        Development, Machine Learning and Cloud
+                        Computing. I enjoy building practical,
+                        scalable and user-focused software solutions.
+
+                    </p>
+
+                    <div class="hero-buttons">
+
+                        <a href="#projects" class="btn btn-primary">
+
+                            Explore My Work
+
+                            <i class="fa-solid fa-arrow-up-right-from-square"></i>
+
+                        </a>
+
+                        <a href="#resume" class="btn btn-outline">
+
+                            <i class="fa-solid fa-file-arrow-down"></i>
+
+                            View Resume
+
+                        </a>
+
+                    </div>
+
+                    <div class="social-links">
+
+                        <a href="https://github.com/sejal2130"
+                           target="_blank"
+                           rel="noopener noreferrer"
+                           aria-label="GitHub">
+
+                            <i class="fa-brands fa-github"></i>
+
+                        </a>
+
+                        <a href="mailto:sejalbangar92@gmail.com"
+                           aria-label="Email">
+
+                            <i class="fa-solid fa-envelope"></i>
+
+                        </a>
+
+                        <a href="#contact" aria-label="Contact">
+
+                            <i class="fa-solid fa-message"></i>
+
+                        </a>
+
+                    </div>
+
+                </div>
+
+                <!-- Animated AI Graphic -->
+
+                <div class="hero-visual" aria-hidden="true">
+
+                    <div class="visual-glow"></div>
+
+                    <div class="orbit orbit-one"></div>
+
+                    <div class="orbit orbit-two"></div>
+
+                    <div class="orbit orbit-three"></div>
+
+                    <div class="ai-core">
+
+                        <i class="fa-solid fa-brain"></i>
+
+                        <strong>AI</strong>
+
+                        <small>ENGINEERING</small>
+
+                    </div>
+
+                    <div class="floating-node node-one">
+
+                        <i class="fa-brands fa-python"></i>
+
+                        Python
+
+                    </div>
+
+                    <div class="floating-node node-two">
+
+                        <i class="fa-brands fa-react"></i>
+
+                        React
+
+                    </div>
+
+                    <div class="floating-node node-three">
+
+                        <i class="fa-solid fa-cloud"></i>
+
+                        Cloud
+
+                    </div>
+
+                    <div class="floating-node node-four">
+
+                        <i class="fa-solid fa-microchip"></i>
+
+                        ML
+
+                    </div>
+
+                    <div class="floating-node node-five">
+
+                        <i class="fa-solid fa-database"></i>
+
+                        Data
+
+                    </div>
+
+                </div>
+
+            </div>
+
+            <!-- Statistics -->
+
+            <div class="container stats-grid">
+
+                <div class="stat-card">
+
+                    <strong>8.81</strong>
+
+                    <span>Academic CGPA</span>
+
+                </div>
+
+                <div class="stat-card">
+
+                    <strong>5+</strong>
+
+                    <span>Technical Projects</span>
+
+                </div>
+
+                <div class="stat-card">
+
+                    <strong>2</strong>
+
+                    <span>Scholarships</span>
+
+                </div>
+
+                <div class="stat-card">
+
+                    <strong>40+</strong>
+
+                    <span>DSA Problems</span>
+
+                </div>
+
+            </div>
+
+        </section>
+
+        <!-- ================= ABOUT ================= -->
+
+        <section id="about" class="section container reveal">
+
+            <div class="section-heading">
+
+                <span class="section-label">01 / INTRODUCTION</span>
+
+                <h2>About Me</h2>
+
+                <p>Get to know my background and interests.</p>
+
+            </div>
+
+            <div class="about-grid">
+
+                <article class="card about-card">
+
+                    <div class="card-icon">
+
+                        <i class="fa-solid fa-user-graduate"></i>
+
+                    </div>
+
+                    <h3>Who I Am</h3>
+
+                    <p>
+
+                        I am a Computer Engineering student at
+                        Nutan Maharashtra Institute of Engineering
+                        and Technology (NMIET), Pune, with a
+                        CGPA of 8.81/10.
+
+                    </p>
+
+                    <p>
+
+                        My interests include Artificial Intelligence,
+                        full-stack architecture, system automation,
+                        machine learning and cloud deployments.
+
+                    </p>
+
+                    <p>
+
+                        I am expanding my knowledge in Data Science,
+                        Generative AI, LangChain, Retrieval-Augmented
+                        Generation and Large Language Models while
+                        developing practical software applications.
+
+                    </p>
+
+                    <div class="tags">
+
+                        <span>Problem Solving</span>
+                        <span>Continuous Learning</span>
+                        <span>Software Engineering</span>
+                        <span>Innovation</span>
+
+                    </div>
+
+                </article>
+
+                <article class="card education-card">
+
+                    <div class="card-icon">
+
+                        <i class="fa-solid fa-graduation-cap"></i>
+
+                    </div>
+
+                    <h3>Education</h3>
+
+                    <div class="education-item">
+
+                        <span class="education-year">Present</span>
+
+                        <h4>B.E. Computer Engineering</h4>
+
+                        <p>NMIET, Pune</p>
+
+                        <strong>CGPA: 8.81 / 10</strong>
+
+                    </div>
+
+                    <div class="education-item">
+
+                        <span class="education-year">2023</span>
+
+                        <h4>Higher Secondary Education</h4>
+
+                        <strong>80.16%</strong>
+
+                    </div>
+
+                    <div class="education-item">
+
+                        <span class="education-year">2021</span>
+
+                        <h4>Secondary School Education</h4>
+
+                        <strong>82.60%</strong>
+
+                    </div>
+
+                </article>
+
+            </div>
+
+        </section>
+
+        <!-- ================= SKILLS ================= -->
+
+        <section id="skills" class="section section-alt">
+
+            <div class="container reveal">
+
+                <div class="section-heading">
+
+                    <span class="section-label">02 / EXPERTISE</span>
+
+                    <h2>Technical Skills</h2>
+
+                    <p>Technologies and tools I work with.</p>
+
+                </div>
+
+                <div class="skills-grid">
+
+                    <article class="card skill-card">
+
+                        <div class="card-icon">
+
+                            <i class="fa-solid fa-code"></i>
+
+                        </div>
+
+                        <h3>Programming Languages</h3>
+
+                        <div class="tags">
+
+                            <span>Java</span>
+                            <span>Python</span>
+                            <span>C++</span>
+                            <span>JavaScript</span>
+                            <span>SQL</span>
+
+                        </div>
+
+                    </article>
+
+                    <article class="card skill-card">
+
+                        <div class="card-icon">
+
+                            <i class="fa-solid fa-brain"></i>
+
+                        </div>
+
+                        <h3>AI & Machine Learning</h3>
+
+                        <div class="tags">
+
+                            <span>Scikit-learn</span>
+                            <span>TensorFlow</span>
+                            <span>Machine Learning</span>
+                            <span>Generative AI</span>
+                            <span>LangChain</span>
+                            <span>RAG</span>
+                            <span>LLMs</span>
+
+                        </div>
+
+                    </article>
+
+                    <article class="card skill-card">
+
+                        <div class="card-icon">
+
+                            <i class="fa-solid fa-chart-line"></i>
+
+                        </div>
+
+                        <h3>Data Science</h3>
+
+                        <div class="tags">
+
+                            <span>NumPy</span>
+                            <span>Pandas</span>
+                            <span>Matplotlib</span>
+                            <span>Data Analysis</span>
+                            <span>Data Preprocessing</span>
+
+                        </div>
+
+                    </article>
+
+                    <article class="card skill-card">
+
+                        <div class="card-icon">
+
+                            <i class="fa-solid fa-layer-group"></i>
+
+                        </div>
+
+                        <h3>Full Stack Development</h3>
+
+                        <div class="tags">
+
+                            <span>HTML5</span>
+                            <span>CSS3</span>
+                            <span>React.js</span>
+                            <span>Node.js</span>
+                            <span>Express.js</span>
+                            <span>Spring Boot</span>
+                            <span>FastAPI</span>
+                            <span>REST APIs</span>
+                            <span>Bootstrap</span>
+                            <span>MERN Stack</span>
+
+                        </div>
+
+                    </article>
+
+                    <article class="card skill-card">
+
+                        <div class="card-icon">
+
+                            <i class="fa-solid fa-cloud"></i>
+
+                        </div>
+
+                        <h3>Cloud & DevOps</h3>
+
+                        <div class="tags">
+
+                            <span>AWS</span>
+                            <span>Docker</span>
+                            <span>Kubernetes</span>
+                            <span>Jenkins</span>
+                            <span>Terraform</span>
+                            <span>Git</span>
+                            <span>GitHub</span>
+                            <span>Linux</span>
+                            <span>CI/CD</span>
+
+                        </div>
+
+                    </article>
+
+                    <article class="card skill-card">
+
+                        <div class="card-icon">
+
+                            <i class="fa-solid fa-database"></i>
+
+                        </div>
+
+                        <h3>Databases & Fundamentals</h3>
+
+                        <div class="tags">
+
+                            <span>MySQL</span>
+                            <span>MongoDB</span>
+                            <span>DBMS</span>
+                            <span>DSA</span>
+                            <span>OOP</span>
+                            <span>Operating Systems</span>
+                            <span>Computer Networks</span>
+
+                        </div>
+
+                    </article>
+
+                </div>
+
+            </div>
+
+        </section>
+
+        <!-- ================= EXPERIENCE ================= -->
+
+        <section id="experience" class="section container reveal">
+
+            <div class="section-heading">
+
+                <span class="section-label">03 / CAREER</span>
+
+                <h2>Work Experience</h2>
+
+                <p>My practical industry learning experience.</p>
+
+            </div>
+
+            <div class="timeline">
+
+                <article class="card experience-card">
+
+                    <div class="experience-top">
+
+                        <div class="card-icon">
+
+                            <i class="fa-solid fa-cloud"></i>
+
+                        </div>
+
+                        <span class="duration">45 Days</span>
+
+                    </div>
+
+                    <h3>Cloud Computing & DevOps Intern</h3>
+
+                    <p class="company">Scalefull · Remote</p>
+
+                    <ul>
+
+                        <li>
+
+                            Worked with Jenkins, Docker,
+                            Kubernetes, Terraform and AWS.
+
+                        </li>
+
+                        <li>
+
+                            Developed an automated CI/CD pipeline
+                            using Jenkins, Docker and GitHub.
+
+                        </li>
+
+                        <li>
+
+                            Gained practical experience in
+                            cloud infrastructure, containerization
+                            and automated deployment workflows.
+
+                        </li>
+
+                    </ul>
+
+                    <div class="tags">
+
+                        <span>Jenkins</span>
+                        <span>Docker</span>
+                        <span>AWS</span>
+                        <span>Terraform</span>
+                        <span>Kubernetes</span>
+
+                    </div>
+
+                </article>
+
+            </div>
+
+        </section>
+
+        <!-- ================= PROJECTS ================= -->
+
+        <section id="projects" class="section section-alt">
+
+            <div class="container reveal">
+
+                <div class="section-heading">
+
+                    <span class="section-label">04 / PORTFOLIO</span>
+
+                    <h2>Featured Projects</h2>
+
+                    <p>Exploring technology through practical solutions.</p>
+
+                </div>
+
+                <div class="project-filters"
+                     aria-label="Filter projects">
+
+                    <button class="filter-btn active"
+                            data-filter="all"
+                            aria-pressed="true">
+
+                        All Projects
+
+                    </button>
+
+                    <button class="filter-btn"
+                            data-filter="ai"
+                            aria-pressed="false">
+
+                        Artificial Intelligence
+
+                    </button>
+
+                    <button class="filter-btn"
+                            data-filter="web"
+                            aria-pressed="false">
+
+                        Full Stack
+
+                    </button>
+
+                    <button class="filter-btn"
+                            data-filter="cloud"
+                            aria-pressed="false">
+
+                        Cloud & DevOps
+
+                    </button>
+
+                </div>
+
+                <div class="projects-grid">
+
+                    <!-- Project 1 -->
+
+                    <article class="card project-card"
+                             data-category="ai web">
+
+                        <div class="project-visual healthcare">
+
+                            <span class="project-type">AI / HEALTHCARE</span>
+
+                            <i class="fa-solid fa-heart-pulse"></i>
+
+                            <div class="visual-caption">
+                                Intelligent Healthcare
+                            </div>
+
+                        </div>
+
+                        <div class="project-content">
+
+                            <span class="project-label">
+                                FINAL YEAR PROJECT
+                            </span>
+
+                            <h3>PCOSCare</h3>
+
+                            <p>
+
+                                AI-based PCOS/PCOD risk prediction
+                                and personalized diet and lifestyle
+                                recommendation system using machine
+                                learning. Designed for risk screening,
+                                not clinical diagnosis.
+
+                            </p>
+
+                            <div class="tags">
+
+                                <span>Python</span>
+                                <span>FastAPI</span>
+                                <span>React</span>
+                                <span>Scikit-learn</span>
+
+                            </div>
+
+                            <div class="project-links">
+
+                                <a href="https://pcoscare-chi.vercel.app/"
+                                   target="_blank"
+                                   rel="noopener noreferrer">
+
+                                    Live Website
+
+                                    <i class="fa-solid fa-arrow-up-right-from-square"></i>
+
+                                </a>
+
+                            </div>
+
+                        </div>
+
+                    </article>
+
+                    <!-- Project 2 -->
+
+                    <article class="card project-card"
+                             data-category="web">
+
+                        <div class="project-visual ecommerce">
+
+                            <span class="project-type">FULL STACK</span>
+
+                            <i class="fa-solid fa-cart-shopping"></i>
+
+                            <div class="visual-caption">
+                                E-Commerce Platform
+                            </div>
+
+                        </div>
+
+                        <div class="project-content">
+
+                            <span class="project-label">MERN PROJECT</span>
+
+                            <h3>ShopOne</h3>
+
+                            <p>
+
+                                Full-stack e-commerce application
+                                featuring user authentication,
+                                product management, shopping cart
+                                and order management workflows.
+
+                            </p>
+
+                            <div class="tags">
+
+                                <span>MongoDB</span>
+                                <span>Express.js</span>
+                                <span>React</span>
+                                <span>Node.js</span>
+
+                            </div>
+
+                            <div class="project-links">
+
+                                <a href="https://github.com/sejal2130"
+                                   target="_blank"
+                                   rel="noopener noreferrer">
+
+                                    GitHub Profile
+
+                                    <i class="fa-brands fa-github"></i>
+
+                                </a>
+
+                            </div>
+
+                        </div>
+
+                    </article>
+
+                    <!-- Project 3 -->
+
+                    <article class="card project-card"
+                             data-category="web">
+
+                        <div class="project-visual hospital">
+
+                            <span class="project-type">JAVA FULL STACK</span>
+
+                            <i class="fa-solid fa-hospital"></i>
+
+                            <div class="visual-caption">
+                                Hospital Management
+                            </div>
+
+                        </div>
+
+                        <div class="project-content">
+
+                            <span class="project-label">WEB APPLICATION</span>
+
+                            <h3>Hospital Management System</h3>
+
+                            <p>
+
+                                Role-based web application for
+                                managing patient records, doctor
+                                allocations, appointments and
+                                billing using MVC architecture.
+
+                            </p>
+
+                            <div class="tags">
+
+                                <span>Java</span>
+                                <span>Spring Boot</span>
+                                <span>REST APIs</span>
+                                <span>MySQL</span>
+
+                            </div>
+
+                            <div class="project-links">
+
+                                <a href="https://github.com/sejal2130"
+                                   target="_blank"
+                                   rel="noopener noreferrer">
+
+                                    GitHub Profile
+
+                                    <i class="fa-brands fa-github"></i>
+
+                                </a>
+
+                            </div>
+
+                        </div>
+
+                    </article>
+
+                    <!-- Project 4 -->
+
+                    <article class="card project-card"
+                             data-category="web">
+
+                        <div class="project-visual education">
+
+                            <span class="project-type">EDUCATION</span>
+
+                            <i class="fa-solid fa-book-open"></i>
+
+                            <div class="visual-caption">
+                                Digital Learning
+                            </div>
+
+                        </div>
+
+                        <div class="project-content">
+
+                            <span class="project-label">ACADEMIC PROJECT</span>
+
+                            <h3>Study Material Platform</h3>
+
+                            <p>
+
+                                Academic platform for NMIET students
+                                to access, filter and share
+                                subject-wise educational resources
+                                efficiently.
+
+                            </p>
+
+                            <div class="tags">
+
+                                <span>HTML</span>
+                                <span>CSS</span>
+                                <span>JavaScript</span>
+                                <span>MySQL</span>
+
+                            </div>
+
+                            <div class="project-links">
+
+                                <a href="https://github.com/sejal2130"
+                                   target="_blank"
+                                   rel="noopener noreferrer">
+
+                                    GitHub Profile
+
+                                    <i class="fa-brands fa-github"></i>
+
+                                </a>
+
+                            </div>
+
+                        </div>
+
+                    </article>
+
+                    <!-- Project 5 -->
+
+                    <article class="card project-card"
+                             data-category="ai cloud">
+
+                        <div class="project-visual cloud">
+
+                            <span class="project-type">AI / CLOUD</span>
+
+                            <i class="fa-solid fa-network-wired"></i>
+
+                            <div class="visual-caption">
+                                AI & Cloud Automation
+                            </div>
+
+                        </div>
+
+                        <div class="project-content">
+
+                            <span class="project-label">SELF DEVELOPMENT</span>
+
+                            <h3>AI & Cloud Implementations</h3>
+
+                            <p>
+
+                                Hands-on projects exploring
+                                Generative AI workflows, RAG
+                                experimentation, microservices
+                                and automated application deployments.
+
+                            </p>
+
+                            <div class="tags">
+
+                                <span>Python</span>
+                                <span>LangChain</span>
+                                <span>Docker</span>
+                                <span>Cloud Computing</span>
+
+                            </div>
+
+                            <div class="project-links">
+
+                                <a href="https://github.com/sejal2130"
+                                   target="_blank"
+                                   rel="noopener noreferrer">
+
+                                    GitHub Profile
+
+                                    <i class="fa-brands fa-github"></i>
+
+                                </a>
+
+                            </div>
+
+                        </div>
+
+                    </article>
+
+                </div>
+
+            </div>
+
+        </section>
+
+        <!-- ================= ACHIEVEMENTS ================= -->
+
+        <section id="achievements" class="section container reveal">
+
+            <div class="section-heading">
+
+                <span class="section-label">05 / MILESTONES</span>
+
+                <h2>Achievements & Honors</h2>
+
+                <p>Recognition, competitions and academic milestones.</p>
+
+            </div>
+
+            <div class="achievements-grid">
+
+                <article class="card achievement-card">
+
+                    <div class="card-icon">
+
+                        <i class="fa-solid fa-award"></i>
+
+                    </div>
+
+                    <div>
+
+                        <h3>Scholarship Awardee</h3>
+
+                        <p>
+
+                            Selected for Katalyst India and
+                            Lila Poonawalla Foundation Scholarships.
+
+                        </p>
+
+                    </div>
+
+                </article>
+
+                <article class="card achievement-card">
+
+                    <div class="card-icon">
+
+                        <i class="fa-solid fa-trophy"></i>
+
+                    </div>
+
+                    <div>
+
+                        <h3>Smart India Hackathon</h3>
+
+                        <p>
+
+                            Shortlisted during the Smart India
+                            Hackathon selection process.
+
+                        </p>
+
+                    </div>
+
+                </article>
+
+                <article class="card achievement-card">
+
+                    <div class="card-icon">
+
+                        <i class="fa-solid fa-medal"></i>
+
+                    </div>
+
+                    <div>
+
+                        <h3>Katathon Finalist</h3>
+
+                        <p>
+
+                            Reached the final round of the
+                            nationwide hackathon organized by TomTom.
+
+                        </p>
+
+                    </div>
+
+                </article>
+
+                <article class="card achievement-card">
+
+                    <div class="card-icon">
+
+                        <i class="fa-solid fa-laptop-code"></i>
+
+                    </div>
+
+                    <div>
+
+                        <h3>Competitive Programming</h3>
+
+                        <p>
+
+                            Solved 40+ LeetCode problems and
+                            secured a Top 10 position in a
+                            college DSA competition.
+
+                        </p>
+
+                    </div>
+
+                </article>
+
+            </div>
+
+        </section>
+
+        <!-- ================= RESUME ================= -->
+
+        <section id="resume" class="section section-alt">
+
+            <div class="container reveal">
+
+                <div class="section-heading">
+
+                    <span class="section-label">06 / PROFESSIONAL PROFILE</span>
+
+                    <h2>My Resume</h2>
+
+                    <p>Explore my academic and technical background.</p>
+
+                </div>
+
+                <div class="resume-card">
+
+                    <div class="resume-icon">
+
+                        <i class="fa-solid fa-file-lines"></i>
+
+                    </div>
+
+                    <div class="resume-content">
+
+                        <h3>Sejal Bangar</h3>
+
+                        <p>
+
+                            Computer Engineering |
+                            AI & Machine Learning |
+                            Full Stack Development
+
+                        </p>
+
+                        <p id="resume-status">
+
+                            Resume availability will be checked.
+
+                        </p>
+
+                        <div class="resume-actions">
+
+                            <a href="./resume.pdf"
+                               class="btn btn-primary"
+                               id="resume-download"
+                               download="Sejal_Bangar_Resume.pdf"
+                               hidden>
+
+                                <i class="fa-solid fa-download"></i>
+
+                                Download Resume
+
+                            </a>
+
+                            <a href="C:\Users\sejal\Downloads\archive\Porfolio\porfolio\Sejal_Bangar_AI_Engineer.pdf.pdf"
+                               class="btn btn-outline"
+                               id="resume-view"
+                               target="_blank"
+                               rel="noopener noreferrer"
+                               hidden>
+
+                                <i class="fa-solid fa-eye"></i>
+
+                                View Resume
+
+                            </a>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+        <!-- ================= CONTACT ================= -->
+
+        <section id="contact" class="section container reveal">
+
+            <div class="section-heading">
+
+                <span class="section-label">07 / CONTACT</span>
+
+                <h2>Let's Connect</h2>
+
+                <p>Open to learning, collaboration and career opportunities.</p>
+
+            </div>
+
+            <div class="contact-grid">
+
+                <article class="card contact-card">
+
+                    <div class="card-icon">
+
+                        <i class="fa-solid fa-envelope"></i>
+
+                    </div>
+
+                    <h3>Email</h3>
+
+                    <a href="mailto:sejalbangar92@gmail.com">
+
+                        sejalbangar92@gmail.com
+
+                    </a>
+
+                    <button id="copy-email" class="small-button">
+
+                        <i class="fa-regular fa-copy"></i>
+
+                        Copy Email
+
+                    </button>
+
+                </article>
+
+                <article class="card contact-card">
+
+                    <div class="card-icon">
+
+                        <i class="fa-brands fa-github"></i>
+
+                    </div>
+
+                    <h3>GitHub</h3>
+
+                    <a href="https://github.com/sejal2130"
+                       target="_blank"
+                       rel="noopener noreferrer">
+
+                        github.com/sejal2130
+
+                    </a>
+
+                </article>
+
+                <article class="card contact-card">
+
+                    <div class="card-icon">
+
+                        <i class="fa-solid fa-location-dot"></i>
+
+                    </div>
+
+                    <h3>Location</h3>
+
+                    <p>Pune, Maharashtra, India</p>
+
+                </article>
+
+            </div>
+
+            <div class="contact-cta">
+
+                <h3>Have an exciting opportunity?</h3>
+
+                <p>
+
+                    I am interested in AI Engineering,
+                    Software Development, Full Stack
+                    and Cloud Computing opportunities.
+
+                </p>
+
+                <a href="mailto:sejalbangar92@gmail.com"
+                   class="btn btn-primary">
+
+                    <i class="fa-solid fa-paper-plane"></i>
+
+                    Send Me a Message
+
+                </a>
+
+            </div>
+
+        </section>
+
+    </main>
+
+    <!-- ================= FOOTER ================= -->
+
+    <footer class="footer">
+
+        <div class="container footer-content">
+
+            <a href="#hero" class="logo">
+
+                SB<span>.dev</span>
+
+            </a>
+
+            <p>
+
+                © <span id="year">2026</span> Sejal Bangar.
+                Designed & Built with Passion.
+
+            </p>
+
+            <a href="https://github.com/sejal2130"
+               target="_blank"
+               rel="noopener noreferrer"
+               aria-label="GitHub">
+
+                <i class="fa-brands fa-github"></i>
+
+            </a>
+
+        </div>
+
+    </footer>
+
+    <button id="back-top"
+            aria-label="Back to top">
+
+        <i class="fa-solid fa-arrow-up"></i>
+
+    </button>
+
+    <div id="toast" role="status" aria-live="polite"></div>
+
+</body>
+
 </html>
